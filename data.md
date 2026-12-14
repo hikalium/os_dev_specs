@@ -37,8 +37,11 @@ CDC1.2_WMC1.1_012011/CDC1.2_WMC1.1/usbcdc12/CDC120-20101103-track.pdf
 - p.20: 02h: Communications Device Class Code
 - p.20: 02h: Communications Interface Class Code
 - p.20: 06h: Ethernet Networking Control Model: Interface Subclass Code
+- p.20: 4.3 Communications Class Subclass Codes (0Dh: Network Control Model)
 - p.21: 0Ah: Data Interface Class
 - p.25: Table 12: Type Values for the bDescriptorType Field
+- p.32: 6.3 Management Element Notifications
+- p.33: 6.3.3 ConnectionSpeedChange
 
 
 # `ecm_1_2`
@@ -48,6 +51,17 @@ Universal Serial Bus Communications Class Subclass Specification for Ethernet Co
 zip
 https://www.usb.org/sites/default/files/CDC1.2_WMC1.1_012011.zip
 CDC1.2_WMC1.1_012011/CDC1.2_WMC1.1/usbcdc12/ECM120.pdf
+```
+
+- p.15: 5.4 Ethernet Networking Functional Descriptor
+
+
+# `ecma_48_5th`
+
+```
+Standard ECMA-48 Control Functions for Coded Character Sets, 5th edition (June 1991)
+pdf
+https://ecma-international.org/wp-content/uploads/ECMA-48_5th_edition_june_1991.pdf
 ```
 
 
@@ -87,6 +101,11 @@ https://www.usb.org/sites/default/files/hid1_11.pdf
 - p.17: `4.1 The HID Class (interface_class == 3 -> HID)`
 - p.18: `4.2 Subclass (interface_subclass == 1 -> Boot Interface)`
 - p.19: `4.3 Protocols (interface_protocol 1 -> keyboard, 2 -> mouse)`
+- p.61: 7.2.1 Get_Report Request
+- p.62: 7.2.2 Set_Report Request
+- p.64: 7.2.5 Get_Protocol Request
+- p.64: 7.2.6 Set_Protocol Request
+- p.66: 8.3 Report Format for Array Items (modifier byte)
 
 
 # `hpet_1_0a`
@@ -132,7 +151,14 @@ pdf
 https://www.usb.org/sites/default/files/NCM11.pdf
 ```
 
-
+- p.24: 3.2.1 NTH for 16-bit NTB (NTH16)
+- p.26: 3.3.1 NDP for 16-bit NTBs (NDP16)
+- p.28: 3.3.4 NCM Ethernet Frame Alignment
+- p.45: Table 6-2: NCM Functional Descriptor
+- p.48: Table 7-2: Class-Specific Request Codes for Network Control Model subclass
+- p.49: 7.2.1 GetNtbParameters
+- p.50: 7.2.2 GetNetAddress
+- p.50: 7.2.3 SetNetAddress
 
 
 # `pci_22`
@@ -305,12 +331,15 @@ https://www.usb.org/sites/default/files/usb_20_20190524.zip
 usb_20_20190524/usb_20.pdf
 ```
 
+- p.67: 5.5.3 Control Transfer Packet Size Constraints
+- p.76: 5.7 Interrupt Transfers
 - p.268: Figure 9-1. Device State Diagram
 - p.276: bmRequestType bitmap
 - p.278: 9.4 Standard Device Requests
 - p.279: Table 9-4. Standard Request Codes
 - p.279: Table 9-5. Descriptor Types
 - p.281: 9.4.3 Get Descriptor Request
+- p.282: 9.4.4 Get Interface
 - p.282: All devices must provide a device descriptor and at least one configuration descriptor
 - p.297: 9.6.6 Endpoint Descriptor
 - p.301: 9.6.7 String Descriptor
@@ -343,8 +372,10 @@ https://www.intel.com/content/dam/www/public/us/en/documents/technical-specifica
 - p.107: No Op command
 - p.161: 4.8.2 Endpoint Context Initialization
 - p.163: Figure 4-5: Endpoint State Diagram
+- p.258: 4.14.2 Periodic Transfer Ring Scheduling
 - p.300: Figure 4-25: USB2 Root Hub Port State Machine
 - p.370: Register Attributes
+- p.383: 5.3.4 Structural Parameters 2 (HCSPARAMS2)
 - p.406: 5.4.8 Port Status and Control Register (PORTSC)
 - p.439: Data structure requirements
 - p.454: 6.2.3.2 Configure Endpoint Command Usage
