@@ -333,6 +333,7 @@ usb_20_20190524/usb_20.pdf
 
 - p.67: 5.5.3 Control Transfer Packet Size Constraints
 - p.76: 5.7 Interrupt Transfers
+- p.80: Interrupt transfers are moved over the USB by accessing an interrupt endpoint every specified period
 - p.268: Figure 9-1. Device State Diagram
 - p.276: bmRequestType bitmap
 - p.278: 9.4 Standard Device Requests
